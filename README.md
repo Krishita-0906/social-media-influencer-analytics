@@ -278,5 +278,14 @@ which fully demonstrate the analytical workflow and project outcomes.
 ---
 
 # 📜 License
-
 This project is shared for educational and portfolio purposes.
+
+---
+
+## © Copyright
+
+© 2026 Krishita K K. All Rights Reserved.
+
+This repository is shared solely for portfolio and evaluation purposes.
+
+No part of this source code may be copied, modified, redistributed, or used in other projects without prior written permission from the author.
